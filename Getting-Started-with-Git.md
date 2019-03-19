@@ -1,0 +1,10 @@
+# Getting Started with Git
+
+First Draft. Do not use
+
+## 1. Download [Git](https://git-scm.com/download/win)
+## 2. Create a project folder on your machine
+For example, I created folder my-project in my D drive
+## 3. Open Git Bash
+## 4. Navigate to your folder
+**Tip** You can copy and paste the directory 
