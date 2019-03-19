@@ -7,4 +7,5 @@ First Draft. Do not use
 For example, I created folder my-project in my D drive
 ## 3. Open Git Bash
 ## 4. Navigate to your folder
-**Tip** You can copy and paste the directory 
+**Tip** You can copy and paste the file path from the address bar in File Explorer
+ * Left click after the file name
