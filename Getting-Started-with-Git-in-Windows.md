@@ -19,5 +19,7 @@ For example, I created folder my-project in my D drive
 
 ![](https://user-images.githubusercontent.com/11257976/54650032-8fc48f80-4a7a-11e9-9403-105583eccbc7.png)
 ## 4. Clone repository
-
+`git clone https://github.com/billiemj/webapp.git`
+## 5. Modify file with favorite text editor
+One of my favorites is Visual Studio Code
 
