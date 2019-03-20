@@ -30,7 +30,7 @@ One of my favorites is [Visual Studio Code](https://code.visualstudio.com/)
 ## 9. Track all files
 `git add -A`
 ## 9. Commit changes
-`git commit -am "Message"
+`git commit -am "Message"`
 ## 10. Push changes to repository
 `git push origin your-branch`
 
