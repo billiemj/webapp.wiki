@@ -21,5 +21,6 @@ For example, I created folder my-project in my D drive
 ## 4. Clone repository
 `git clone https://github.com/billiemj/webapp.git`
 ## 5. Modify file with favorite text editor
-One of my favorites is Visual Studio Code
+One of my favorites is [Visual Studio Code](https://code.visualstudio.com/)
+
 
