@@ -25,10 +25,12 @@ For example, I created folder my-project in my D drive
 One of my favorites is [Visual Studio Code](https://code.visualstudio.com/)
 ## 6. Create a new branch
 `git branch your-branch`
-## 7. Track all files
+## 7. Check out the new branch
+`git checkout your-branch`
+## 9. Track all files
 `git add -A`
-## 8. Commit changes
+## 9. Commit changes
 `git commit -am "Message"
-## 9. Push changes to repository
+## 10. Push changes to repository
 `git push origin your-branch`
 
