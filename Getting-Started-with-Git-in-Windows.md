@@ -18,6 +18,6 @@ For example, I created folder my-project in my D drive
 * Press `Enter` on keyboard
 
 ![](https://user-images.githubusercontent.com/11257976/54650032-8fc48f80-4a7a-11e9-9403-105583eccbc7.png)
-
+## 4. Clone repository
 
 
