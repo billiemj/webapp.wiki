@@ -14,6 +14,9 @@ For example, I created folder my-project in my D drive
 ![](https://user-images.githubusercontent.com/11257976/54649156-1d05e500-4a77-11e9-974b-7a1ebbf3dfce.jpg)
 * You will now see the file path instead of words. Use `ctrl` + `c` to copy the file path
 ![](https://user-images.githubusercontent.com/11257976/54649424-29d70880-4a78-11e9-8807-4bb4dbaeb1d5.png)
-## 4. Open Windows PowerShell
+* Open Windows PowerShell, type `cd`, add a space, then use `ctrl` + `v` to paste the file path
+* Press `Enter`
+
+![](https://user-images.githubusercontent.com/11257976/54650032-8fc48f80-4a7a-11e9-9403-105583eccbc7.png)
 
 
