@@ -10,7 +10,7 @@
 
 Grabs online updates and merges them with your local work
 
-```git pull remotename branchname``` Example pull request ```git pull https://github.com/BillieMuzzy/learning-laravel.git learning```
+```git pull remotename branchname``` Example pull request ```git pull https://github.com/billiemj/webapp.git readme-billie```
 
 # Branches
 
