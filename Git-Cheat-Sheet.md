@@ -22,7 +22,7 @@ Grabs online updates and merges them with your local work
 
 ## Merge Branches
 
-See [Git Merge | Atlassian Git Tutorial](https://www.atlassian.com/git/tutorials/using-branches/git-merge)
+See [Git Merge](https://www.atlassian.com/git/tutorials/using-branches/git-merge)
 
 ### Confirm the receiving branch
 
@@ -38,4 +38,4 @@ Once the previously discussed "preparing to merge" steps have been taken a merge
 
 # Forking Repo
 
-hjhjkhkjh
+* See [Git Merge](https://www.atlassian.com/git/tutorials/using-branches/git-merge)
