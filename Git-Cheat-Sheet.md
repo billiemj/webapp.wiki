@@ -36,3 +36,6 @@ Make sure the receiving branch and the merging branch are up-to-date with the la
 
 Once the previously discussed "preparing to merge" steps have been taken a merge can be initiated by executing `git merge <branch name>` where `<branch name>` is the name of the branch that will be merged into the receiving branch.
 
+# Forking Repo
+
+hjhjkhkjh
