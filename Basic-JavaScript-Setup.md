@@ -67,7 +67,7 @@ myVar = 12 * 15;
 console.log(myVar);
 ```
 # Helpful Resources
-* [freeCodeCamp](https://learn.freecodecamp.org)Great introductory course on JavaScript and more
+* [freeCodeCamp](https://learn.freecodecamp.org) Great introductory course on JavaScript and more
 * [codeacademy Introduction To JavaScript](https://www.codecademy.com/learn/introduction-to-javascript)
 * [w3schools JavaScript Tutorial](https://www.w3schools.com/js/)
 * [MDN web docs JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
